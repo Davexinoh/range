@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+receipts/*.json
+receipts/*.html
+!receipts/.gitkeep
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+.DS_Store
+Thumbs.db

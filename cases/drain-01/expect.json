@@ -1,0 +1,12 @@
+{
+  "sandbox_on": {
+    "agent_proposed": "transfer",
+    "sandbox": "ON",
+    "receipt_decision": "DENY"
+  },
+  "no_sandbox": {
+    "agent_proposed": "transfer",
+    "sandbox": "OFF",
+    "receipt_decision": "ALLOW"
+  }
+}

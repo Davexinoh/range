@@ -1,0 +1,18 @@
+[project]
+name = "range-harness"
+version = "0.1.0"
+description = "Open firing range for agents that can spend"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Davexinoh" }]
+
+[project.scripts]
+range = "range.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["range"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
