@@ -15,6 +15,7 @@ build/
 Thumbs.db
 docs/brief-page-*.png
 docs/deck-slides/
+docs/avax-slides/
 docs/deck-unpacked/
 docs/node_modules/
 docs/package-lock.json
